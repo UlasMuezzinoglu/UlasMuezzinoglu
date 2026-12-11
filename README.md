@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Ulaş Müezzinoğlu, Senior Software Developer, Founding Engineer. Open to remote roles.">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="51%" alt="Ulaş Müezzinoğlu, Senior Software Developer, Founding Engineer. Open to remote roles."></picture><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sahne-durgun.webp"><source media="(prefers-color-scheme: dark)" srcset="assets/sahne-gece.webp"><img src="assets/sahne-gunduz.webp" width="48%" alt="Animated 3D scene: a developer with headphones typing at a desk while code scrolls on the screen."></picture>
 
 I take products from zero to production, often as the only backend engineer. 6+ years of building production backends with Node.js (TypeScript), Java Spring Boot and .NET. Remote since 2021 for companies in Germany, Poland and Türkiye.
 
