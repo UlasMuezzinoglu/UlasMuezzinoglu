@@ -22,4 +22,4 @@ Most of this code lives in private company repositories. [Case studies](https://
 
 Node.js · TypeScript · NestJS · Java · Spring Boot · .NET · PostgreSQL · MongoDB · Redis · Kafka · RabbitMQ · Docker · Kubernetes · AWS · Google Cloud
 
-**[Website](https://ulas-muezzinoglu-net.web.app)** · **[LinkedIn](https://www.linkedin.com/in/ulasmuezzinoglu/)** · **[Email](mailto:ulas.muezzinoglu.dev@gmail.com)**
+**[Website](https://ulasmuezzinoglu.net)** · **[LinkedIn](https://www.linkedin.com/in/ulasmuezzinoglu/)** · **[Email](mailto:contact@ulasmuezzinoglu.net)**
