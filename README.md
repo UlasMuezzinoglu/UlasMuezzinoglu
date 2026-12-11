@@ -5,7 +5,7 @@ I take products from zero to production, often as the only backend engineer. 6+ 
 ### Now
 
 - **[neopay-sdk](https://github.com/UlasMuezzinoglu/neopay-sdk)**: self-hosted crypto payments for Node.js. BTC, LTC, DOGE, USDT (TRON) and XMR, with no database, no cron jobs and no spending keys on your server.
-- **[Governed AI agent teams](https://ulas-muezzinoglu-net.web.app/works/agent-teams/)** that ship production software under written rules and review gates. The architecture and the final review stay mine.
+- **[Governed AI agent teams](https://ulasmuezzinoglu.net/works/agent-teams/)** that ship production software under written rules and review gates. The architecture and the final review stay mine.
 
 ### Shipped
 
@@ -16,7 +16,7 @@ I take products from zero to production, often as the only backend engineer. 6+ 
 | **Car&nbsp;Studio&nbsp;AI**&nbsp;·&nbsp;Türkiye | Led the backend from a monolith to event-driven microservices. Live in 25 countries by the time I left. |
 | **Fitty**&nbsp;·&nbsp;Türkiye | Pay-per-use access to 600+ gyms, with marketplace payouts through iyzico. |
 
-Most of this code lives in private company repositories. [Case studies](https://ulas-muezzinoglu-net.web.app/works/) show how some of it was built.
+Most of this code lives in private company repositories. [Case studies](https://ulasmuezzinoglu.net/works/) show how some of it was built.
 
 ### Stack
 
